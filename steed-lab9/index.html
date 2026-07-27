@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 9 - Kate Steed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lacquer&family=National+Park:wght@200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="white-background-container">
+        <header>
+            <div class="header-text">
+                <h1>Wasatch Wilderness Adventures Summer Camp</h1>
+                <h2>Camp Registration Form</h2>
+            </div>
+            <img src="./images/tent.png" alt="campground-graphic">
+        </header>
+
+        <main>
+            <section class="main-welcome-text">
+                <h3>Welcome Campers!</h3>
+                <p>Ready for an unforgettable summer? Registration for Summer 2026 is officially open! Fill out the form
+                    below
+                    to reserve your space for a season packed with friends, campfires, and outdoor adventure.</p>
+            </section>
+
+            <section>
+                <form>
+
+                    <div class="camper-information">
+                        <div class="grid-layout camper-grid">
+                            <div class="camper-text-grid">
+                                <h3>Camper Information</h3>
+                                <h4><span class="asterisk">*</span> = required</h4>
+                            </div>
+
+                            <div class="camper-name-grid">
+                                <label for="camper-name">Full Name:<span class="asterisk">*</span></label>
+                                <input type="text" id="camper-name" name="camper-name" maxlength="255" required>
+                            </div>
+
+                            <div class="camper-dob-grid">
+                                <label for="camper-dob">Date of Birth:<span class="asterisk">*</span></label>
+                                <input type="date" id="camper-dob" name="camper-dob" required>
+                            </div>
+
+                            <div class="camper-age-groups-grid">
+                                <fieldset>
+                                    <legend>Age Group:<span class="asterisk">*</span></legend>
+                                    <label>
+                                        <input type="radio" name="age" value="mini_campers" required>
+                                        4-6
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="age" value="elementary_campers" required>
+                                        7-10
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="age" value="preteen_campers" required>
+                                        11-13
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="age" value="teen_campers" required>
+                                        14-17
+                                    </label>
+                                </fieldset>
+                            </div>
+
+                            <div class="camper-gender-grid">
+
+                                <fieldset>
+                                    <legend>Gender:<span class="asterisk">*</span></legend>
+                                    <label>
+                                        <input type="radio" name="gender" value="male" required>
+                                        Male
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="gender" value="female" required>
+                                        Female
+                                    </label>
+                                </fieldset>
+                            </div>
+
+
+                            <div class="camper-address-grid">
+                                <label for="camper-address">Address:<span class="asterisk">*</span></label>
+                                <input type="text" id="camper-address" name="camper-address" required>
+                            </div>
+
+                            <div class="camper-t-size-grid">
+                                <label for="size">Choose a T-Shirt Size:<span class="asterisk">*</span></label>
+                                <select id="size" name="size" required>
+                                    <option value="" disabled selected>Select a size...</option>
+                                    <option value="xsm">Extra Small</option>
+                                    <option value="small">Small</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="large">Large</option>
+                                    <option value="xl">Extra Large</option>
+                                </select>
+                            </div>
+
+                            <div class="camper-section-grid">
+                                <label for="section">
+                                    <span class="main-label">Program Section:<span class="asterisk">*</span></span>
+                                    <input type="number" id="section" name="section" min="1" max="4" required>
+                                    <br>
+                                    <span class="sub-label">See "About Us" for Program Section dates & details.</span>
+                                </label>
+
+                            </div>
+
+                            <div class="additional-info-grid">
+                                <label for="additional-info">Is there anything else you'd like us to know about your
+                                    camper?:
+                                    <br>
+                                    <textarea id="additional-info" name="additional-info" rows="4" cols="60"
+                                        maxlength="255"
+                                        placeholder="List any additional questions/comments/concerns here..."></textarea>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="parent-information">
+                        <div class="grid-layout parent-grid">
+
+                            <div class="parent-text-grid">
+                                <h3>Parent/Guardian Information</h3>
+                                <h4><span class="asterisk">*</span> = required</h4>
+                            </div>
+
+                            <div class="parent-name-grid">
+                                <label for="parent-name">Parent/Guardian Name:<span class="asterisk">*</span></label>
+                                <input type="text" id="parent-name" name="parent-name" maxlength="255" required>
+                            </div>
+
+                            <div class="parent-relationship-grid">
+                                <label for="parent-relationship">Relationship to Child:<span
+                                        class="asterisk">*</span></label>
+                                <input type="text" id="parent-relationship" name="parent-relationship" maxlength="255"
+                                    required>
+                            </div>
+
+                            <div class="parent-email-grid">
+                                <label for="email">Email Address:<span class="asterisk">*</span></label>
+                                <input type="email" id="email" name="email" maxlength="50" required>
+                            </div>
+
+                            <div class="parent-phone-grid">
+                                <label for="phone">Phone Number:<span class="asterisk">*</span></label>
+                                <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+                            </div>
+
+
+                            <div class="ec-text-grid">
+                                <h3>Emergency Contanct</h3>
+                                <h4>(Other than Parent/Guardian)</h4>
+                            </div>
+
+                            <div class="ec-name-grid">
+                                <label for="ec-name">Name:<span class="asterisk">*</span></label>
+                                <input type="text" id="ec-name" name="ec-name" maxlength="255" required>
+                            </div>
+
+                            <div class="ec-relationship-grid">
+                                <label for="ec-relationship">Relationship to Child:<span
+                                        class="asterisk">*</span></label>
+                                <input type="text" id="ec-relationship" name="ec-relationship" maxlength="255" required>
+                            </div>
+
+                            <div class="ec-phone-grid">
+                                <label for="ec-phone">Phone Number:<span class="asterisk">*</span></label>
+                                <input type="tel" id="ec-phone" name="ec-phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                                    required>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+
+                    <div class="medical-information">
+                        <div class="grid-layout medical-grid">
+                            <div class="medical-text-grid">
+                                <h3>Medical Information</h3>
+                            </div>
+
+                            <div class="allergies-grid">
+                                <label for="allergies">Please list all known allergies (e.g. foods, medications,
+                                    etc):
+                                    <br>
+                                    <textarea id="allergies" name="allergies" rows="4" cols="50" maxlength="255"
+                                        placeholder="List allergies here..."></textarea>
+                                </label>
+                            </div>
+
+                            <div class="conditions-grid">
+                                <label for="conditions">List any medical conditions or limitations:
+                                    <br>
+                                    <textarea id="conditions" name="conditions" rows="4" cols="50" maxlength="255"
+                                        placeholder="List health conditions/limitations here..."></textarea>
+                                </label>
+                            </div>
+
+                            <div class="medications-grid">
+                                <label for="medications">List any medications your child will take during
+                                    camp:
+                                    <br>
+                                    <textarea id="medications" name="medication" rows="4" cols="50" maxlength="255"
+                                        placeholder="List medications here..."></textarea>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="permissions">
+                        <div class="permissions-text-grid">
+                            <h3>Permissions and Agreements</h3>
+                            <h4><span class="asterisk">*</span> = required</h4>
+                        </div>
+
+                        <div class="permissions-agreements-grid">
+                            <fieldset>
+                                <legend>Check Each Box to Indicate Agreement:</legend>
+                                <label>
+                                    <input type="checkbox" name="agreement-1" value="agreement-1" required>
+                                    I give permission for my child to participate in all camp activities.
+                                    <span class="asterisk">*</span>
+                                </label>
+                                <br>
+                                <label>
+                                    <input type="checkbox" name="agreement-2" value="agreement-2" required>
+                                    I authorize the camp to provide or obtain emergency medical care if necessary.
+                                    <span class="asterisk">*</span>
+                                </label>
+                                <br>
+                                <label>
+                                    <input type="checkbox" name="agreement-3" value="agreement-3">
+                                    I give permission for photos/videos of my child to be used for promotional purposes.
+                                </label>
+                                <br>
+                                <label>
+                                    <input type="checkbox" name="agreement-4" value="agreement-4" required>
+                                    I have read and agree to the camp's policies and procedures.
+                                    <span class="asterisk">*</span>
+                                </label>
+                            </fieldset>
+                        </div>
+                    </div>
+
+                    <div class="buttons">
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </div>
+                </form>
+
+                <div class="success">
+                    <h3>Congratulations!</h3>
+                    <p>Your form has been successfully submitted. We'll be in touch soon!</p>
+                </div>
+            </section>
+        </main>
+
+    </div>
+</body>
+
+</html>

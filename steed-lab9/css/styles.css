@@ -1,0 +1,322 @@
+:root {
+    --color-sky-blue: #acd7ee;
+    --color-green: #a4b35a;
+    --color-dark-green: #406957;
+    --color-button-green: #89954d;
+    --color-orange: #f87335;
+    --color-button-orange: #d4612c;
+    --color-black: #000000;
+    --color-white: #ffffff;
+
+    --space-xsm: 16px;
+    --space-sm: 32px;
+    --space-md: 48px;
+    --space-lg: 64px;
+    --space-xl: 80px;
+    --space-xxl: 96px;
+
+    --icon-sm: 20px;
+    --icon-md: 40px;
+    --icon-lg: 60px;
+
+    --img-sm: 150px;
+    --img-med: 200px;
+    --img-lg: 250px;
+
+    --text-small-notice: 16px;
+    --text-xsm: 18px;
+    --text-sm: 20px;
+    --text-md: 36px;
+    --text-lg: 52px;
+    --text-xl: 68px;
+
+    --font-heading: "National Park", sans-serif;
+    --font-body: arial;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: var(--text-lg);
+    font-family: var(--font-heading);
+    color: var(--color-dark-green);
+}
+
+h2,
+h3 {
+    font-size: var(--text-md);
+    font-family: var(--font-heading);
+}
+
+h3 {
+    color: var(--color-dark-green);
+}
+
+h4 {
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: var(--text-sm);
+    font-family: var(--font-body);
+}
+
+header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    background: linear-gradient(var(--color-sky-blue), var(--color-green), var(--color-dark-green));
+}
+
+.white-background-container {
+    background: var(--color-white);
+    margin: var(--space-md) var(--space-xl);
+    padding: var(--space-xsm);
+    border: solid 5px var(--color-dark-green);
+    min-width: 600px;
+}
+
+.asterisk {
+    color: var(--color-orange);
+}
+
+img {
+    width: 500px;
+    margin: 0 auto;
+}
+
+.main-welcome-text {
+    text-align: center;
+    border-bottom: solid 5px var(--color-dark-green);
+}
+
+.main-welcome-text h3 {
+    color: var(--color-dark-green);
+    margin: var(--space-xsm);
+}
+
+.main-welcome-text p {
+    padding: 0px var(--space-xl) var(--space-sm);
+
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xsm);
+}
+
+label, legend, textarea {
+    font-family: var(--font-body);
+    font-size: var(--text-xsm);
+}
+
+fieldset {
+    padding: var(--space-xsm);
+}
+
+textarea {
+    margin-top: 10px;
+}
+/* Camper Information */
+
+.camper-grid {
+    grid-template-areas:
+        "camper-header camper-header"
+        "camper-name camper-dob"
+        "camper-age camper-gender"
+        "camper-address camper-t-size"
+        "section-info additional-info";
+}
+
+.camper-text-grid {
+    grid-area: camper-header;
+}
+
+.camper-name-grid {
+    grid-area: camper-name;
+}
+
+.camper-dob-grid {
+    grid-area: camper-dob;
+}
+
+.camper-age-groups-grid {
+    grid-area: camper-age;
+}
+
+.camper-gender-grid {
+    grid-area: camper-gender;
+}
+
+.camper-address-grid {
+    grid-area: camper-address;
+}
+
+.camper-t-size-grid {
+    grid-area: camper-t-size;
+}
+
+.camper-section-grid {
+    grid-area: section-info;
+}
+
+.additional-info-grid {
+    grid-area: additional-info;
+}
+
+.camper-information,
+.parent-information,
+.medical-information {
+    border-bottom: 5px solid var(--color-dark-green);
+    padding: var(--space-sm) 0px;
+}
+
+.permissions {
+    padding: var(--space-sm) 0px;
+}
+
+.sub-label {
+    font-style: italic;
+    font-size: var(--text-small-notice);
+}
+
+/* Parent Information */
+
+.parent-grid {
+    grid-template-areas:
+        "parent-header ec-header"
+        "parent-name ec-name"
+        "parent-relationship ec-relationship"
+        "parent-email ec-phone"
+        "parent-phone empty-space";
+}
+
+.parent-text-grid {
+    grid-area: parent-header;
+}
+
+.parent-name-grid {
+    grid-area: parent-name;
+}
+
+.parent-relationship-grid {
+    grid-area: parent-relationship;
+}
+
+.parent-email-grid {
+    grid-area: parent-email;
+}
+
+.parent-phone-grid {
+    grid-area: parent-phone;
+}
+
+.ec-text-grid {
+    grid-area: ec-header;
+}
+
+.ec-name-grid {
+    grid-area: ec-name;
+}
+
+.ec-relationship-grid {
+    grid-area: ec-relationship;
+}
+
+.ec-phone-grid {
+    grid-area: ec-phone;
+}
+
+/* Medical Information */
+
+.medical-grid {
+    grid-template-areas:
+        "medical-header medical-header"
+        "allergies-grid conditions-grid"
+        "medication-grid empty-space";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--space-xsm);
+}
+
+.allergies-grid {
+    grid-area: allergies-grid;
+}
+
+.conditions-grid {
+    grid-area: conditions-grid;
+}
+
+.medications-grid {
+    grid-area: medication-grid;
+}
+
+/* Button Styling  */
+
+.buttons {
+    padding: var(--space-sm) 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: var(--space-md);
+}
+
+button {
+    padding: 24px 40px;
+    cursor: pointer;
+    font-size: var(--text-sm);
+    font-weight: bold;
+    font-family: var(--font-heading);
+}
+
+button[type="submit"] {
+    background-color: var(--color-green);
+    color: black;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--color-button-green);
+}
+
+button[type="reset"] {
+    background-color: var(--color-orange);
+    color: black;
+}
+
+button[type="reset"]:hover {
+    background-color: var(--color-button-orange);
+}
+
+/* Success */
+
+.success {
+    text-align: center;
+    padding: 10px;
+}
+
+.success p {
+    margin-top: 10px;
+}
+
+/* Invalid Styling */
+
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid,
+input[type="number"]:user-invalid,
+select:user-invalid
+ {
+    border-color: var(--color-orange);
+}
+
+input[type="checkbox"]:user-invalid,
+input[type="radio"]:user-invalid {
+    outline: 2px solid var(--color-orange);
+}
